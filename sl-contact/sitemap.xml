@@ -9,20 +9,20 @@
         <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/index.html"/>
     </url>
     <url>
+        <loc>https://opencart.loc/docs/sl-contact/sl-contact-guide/installation.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contact/sl-contact-guide/installation.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/sl-contact-guide/installation.html"/>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/sl-contact-guide/installation.html"/>
+    </url>
+    <url>
         <loc>https://opencart.loc/docs/sl-contact/sl-contact-guide/example/contacts-carousel/index.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contact/sl-contact-guide/example/contacts-carousel/index.html"/>
         <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/sl-contact-guide/example/contacts-carousel/index.html"/>
         <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/sl-contact-guide/example/contacts-carousel/index.html"/>
-    </url>
-    <url>
-        <loc>https://opencart.loc/docs/sl-contact/sl-contact-guide/installation/index.html</loc>
-        <lastmod>2026-12-24</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contact/sl-contact-guide/installation/index.html"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/sl-contact-guide/installation/index.html"/>
-        <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/sl-contact-guide/installation/index.html"/>
     </url>
     <url>
         <loc>https://opencart.loc/docs/sl-contact/sl-contact-guide/module-management/index.html</loc>
@@ -89,20 +89,20 @@
         <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/index.html"/>
     </url>
     <url>
+        <loc>https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/installation.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/installation.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contactsl-contact-guide/installation.html"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/sl-contact-guide/installation.html"/>
+    </url>
+    <url>
         <loc>https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/example/contacts-carousel/index.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/example/contacts-carousel/index.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contactsl-contact-guide/example/contacts-carousel/index.html"/>
         <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/sl-contact-guide/example/contacts-carousel/index.html"/>
-    </url>
-    <url>
-        <loc>https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/installation/index.html</loc>
-        <lastmod>2026-12-24</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/installation/index.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contactsl-contact-guide/installation/index.html"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contactru/sl-contact-guide/installation/index.html"/>
     </url>
     <url>
         <loc>https://opencart.loc/docs/sl-contact/uk/sl-contact-guide/module-management/index.html</loc>
@@ -169,20 +169,20 @@
         <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/index.html"/>
     </url>
     <url>
+        <loc>https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/installation.html</loc>
+        <lastmod>2026-12-24</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/installation.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contactsl-contact-guide/installation.html"/>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/sl-contact-guide/installation.html"/>
+    </url>
+    <url>
         <loc>https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/example/contacts-carousel/index.html</loc>
         <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/example/contacts-carousel/index.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contactsl-contact-guide/example/contacts-carousel/index.html"/>
         <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/sl-contact-guide/example/contacts-carousel/index.html"/>
-    </url>
-    <url>
-        <loc>https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/installation/index.html</loc>
-        <lastmod>2026-12-24</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/installation/index.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://opencart.loc/docs/sl-contactsl-contact-guide/installation/index.html"/>
-        <xhtml:link rel="alternate" hreflang="uk" href="https://opencart.loc/docs/sl-contactuk/sl-contact-guide/installation/index.html"/>
     </url>
     <url>
         <loc>https://opencart.loc/docs/sl-contact/ru/sl-contact-guide/module-management/index.html</loc>
