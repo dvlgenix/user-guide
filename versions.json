@@ -8,5 +8,10 @@
     "version": "sl-core",
     "title": "SL Core",
     "aliases": []
+  },
+  {
+    "version": "sl-contact",
+    "title": "SL Contact",
+    "aliases": []
   }
 ]
